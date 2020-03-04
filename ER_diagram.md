@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/1CYT-poh5Qcd9-fF9-naP0Q7pzNGy10Jf/view?usp=sharing)
+<a href='https://hostingkartinok.com/show-image.php?id=73a7afbad8ee836ed1f2277b2755861c' title='загрузить селфи'><img style="width:100%" src='https://s8.hostingkartinok.com/uploads/images/2020/03/73a7afbad8ee836ed1f2277b2755861c.png' alt='Untitled Diagram.png'  /></a>
