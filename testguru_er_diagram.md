@@ -1,1 +1,0 @@
-![ER_diagram](https://drive.google.com/file/d/1a4zRo4BCfylzv1lY1155MqRWPP2Hlhcr/view?usp=sharing)
