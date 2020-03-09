@@ -1,1 +1,1 @@
-<a href='https://hostingkartinok.com/show-image.php?id=0f3df915d59eb421e34a6176aa621afe' title='поделиться изображение'><img src='https://s8.hostingkartinok.com/uploads/thumbs/2020/03/0f3df915d59eb421e34a6176aa621afe.png' alt='testguru.png' /></a>
+<a href='https://hostingkartinok.com/show-image.php?id=0f3df915d59eb421e34a6176aa621afe' title='разместить изображение'><img style="width:100%" src='https://s8.hostingkartinok.com/uploads/images/2020/03/0f3df915d59eb421e34a6176aa621afe.png' alt='testguru.png'  /></a>
